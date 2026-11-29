@@ -1,0 +1,10 @@
+# Your filled-in profile holds personal data. Never commit it.
+career-profile.md
+
+# Resumes, cover letters and other outputs made while testing
+*.docx
+*.pdf
+*.zip
+
+# Work-wins logs hold employer details
+Wins - *

@@ -1,0 +1,13 @@
+{
+  "name": "job-search-skills",
+  "owner": {
+    "name": "etemis"
+  },
+  "plugins": [
+    {
+      "name": "job-search",
+      "source": "./",
+      "description": "Tailor resumes, prepare for interviews, sync career facts and log work wins, all from your own career profile."
+    }
+  ]
+}
